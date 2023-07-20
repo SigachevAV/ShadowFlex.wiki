@@ -1,0 +1,1 @@
+![](https://github.com/SigachevAV/ShadowFlex/blob/dev/Doca/Splash%20screen.png)
